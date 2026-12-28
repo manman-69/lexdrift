@@ -1,0 +1,11 @@
+# trop lourd pour github
+data/raw/
+
+.venv/
+__pycache__/
+.pytest_cache/
+
+.env
+.DS_Store
+.vscode/
+.idea/
