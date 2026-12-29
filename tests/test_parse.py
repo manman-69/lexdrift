@@ -1,5 +1,8 @@
+import json
+
 import pytest
 
+from lexdrift import parse
 from lexdrift.parse import lire_date, lire_fiche
 
 # une mini fiche avec les pièges vus dans les vraies
@@ -67,3 +70,17 @@ def test_sans_date_importante(tmp_path):
         encoding="utf-8",
     )
     assert lire_fiche(chemin)["date_importante"] is None
+
+
+def test_recherche_guidee_ecartee(tmp_path, monkeypatch):
+    dossier = tmp_path / "raw" / "2026-12-29"
+    dossier.mkdir(parents=True)
+    (dossier / "F1.xml").write_text(FICHE, encoding="utf-8")
+    (dossier / "F3.xml").write_text(
+        FICHE.replace('ID="F1"', 'ID="F3" type="Recherche guidée"'), encoding="utf-8"
+    )
+    monkeypatch.setattr(parse, "DATA_DIR", tmp_path)
+    parse.main()
+
+    lignes = (tmp_path / "fiches.jsonl").read_text("utf-8").splitlines()
+    assert [json.loads(ligne)["id"] for ligne in lignes] == ["F1"]

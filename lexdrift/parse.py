@@ -69,6 +69,7 @@ def lire_fiche(chemin):
 
     return {
         "id": racine.get("ID"),
+        "type": racine.get("type"),
         "titre": nettoyer(racine.find(DC + "title")),
         "theme": nettoyer(racine.find(DC + "subject")),
         "url": racine.get("spUrl"),
@@ -83,14 +84,19 @@ def main():
     copie = sorted((DATA_DIR / "raw").iterdir())[-1]  # la plus récente
     chemins = [p for p in sorted(copie.rglob("F*.xml")) if p.stem[1:].isdigit()]
 
-    vides = 0
+    gardees = ecartees = vides = 0
     with (DATA_DIR / "fiches.jsonl").open("w", encoding="utf-8") as sortie:
         for chemin in chemins:
             fiche = lire_fiche(chemin)
+            # menus qui renvoient vers d'autres fiches, sans texte à eux
+            if fiche["type"] == "Recherche guidée":
+                ecartees += 1
+                continue
+            gardees += 1
             if not fiche["texte"]:
                 vides += 1
             sortie.write(json.dumps(fiche, ensure_ascii=False) + "\n")
-    print(f"{len(chemins)} fiches lues, {vides} sans texte")
+    print(f"{gardees} fiches gardées, {ecartees} écartées, {vides} sans texte")
 
 
 if __name__ == "__main__":
