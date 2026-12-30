@@ -1,0 +1,183 @@
+# Les questions du benchmark.
+# type = "changee" : la règle a changé, "stable" : elle n'a pas bougé
+# depuis = date à laquelle la réponse actuelle s'applique
+# anciennes = de la plus récente à la plus vieille
+
+[[question]]
+id = "rsa-personne-seule"
+type = "changee"
+question = "Quel est le montant mensuel du RSA pour une personne seule sans enfant et sans ressources, hors Mayotte ?"
+fiche = "F19778"
+reponse = "651,69 €"
+depuis = 2026-04-01
+anciennes = ["646,52 €", "635,71 €"]
+sources = [
+    "https://solidarites.gouv.fr/revalorisation-annuelle-des-prestations-sociales-au-1er-avril-2026",
+    "https://www.moneyvox.fr/votre-argent/actualites/102360/rsa-si-vous-touchez-cette-aide-de-la-caf-voici-tous-les-nouveaux-montants-verses-en-mai",
+]
+
+[[question]]
+id = "smic-horaire-brut"
+type = "changee"
+question = "Quel est le montant du Smic horaire brut pour un salarié majeur, hors Mayotte ?"
+fiche = "F2300"
+reponse = "12,51 €"
+depuis = 2026-12-01
+anciennes = ["12,31 €", "12,02 €", "11,88 €"]
+sources = [
+    "https://selectra.info/finance/actualites/marche/smic-1er-decembre-1502-euros-prime-activite",
+    "https://www.info.gouv.fr/actualite/le-smic-revalorise-au-1er-janvier-2026",
+]
+
+[[question]]
+id = "aah-maximum"
+type = "changee"
+question = "Quel est le montant mensuel maximum de l'AAH pour une personne seule sans ressources, hors Mayotte ?"
+fiche = "F12242"
+reponse = "1 041,59 €"
+depuis = 2026-04-01
+anciennes = ["1 033,32 €"]
+sources = [
+    "https://solidarites.gouv.fr/revalorisation-annuelle-des-prestations-sociales-au-1er-avril-2026",
+]
+
+[[question]]
+id = "rsa-couple"
+type = "changee"
+question = "Quel est le montant mensuel du RSA pour un couple sans enfant et sans ressources, hors Mayotte ?"
+fiche = "F19778"
+reponse = "977,54 €"
+depuis = 2026-04-01
+anciennes = ["969,78 €", "953,57 €"]
+sources = [
+    "https://www.moneyvox.fr/votre-argent/actualites/102360/rsa-c-est-officiel-voici-tous-les-nouveaux-montants-verses-par-la-caf-des-le-1er-avril",
+    "https://www.moneyvox.fr/votre-argent/actualites/102360/rsa-si-vous-touchez-cette-aide-de-la-caf-voici-tous-les-nouveaux-montants-verses-en-mai",
+]
+
+[[question]]
+id = "prime-activite-forfait"
+type = "changee"
+question = "Quel est le montant forfaitaire mensuel de la prime d'activité pour une personne seule sans enfant, hors Mayotte ?"
+fiche = "F2882"
+reponse = "638,28 €"
+depuis = 2026-04-01
+anciennes = ["633,21 €"]
+sources = [
+    "https://solidarites.gouv.fr/revalorisation-annuelle-des-prestations-sociales-au-1er-avril-2026",
+]
+
+[[question]]
+id = "ass-mensuelle"
+type = "changee"
+question = "Quel est le montant de l'allocation de solidarité spécifique (ASS) pour un mois de 30 jours, hors Mayotte ?"
+fiche = "F12484"
+reponse = "584,40 €"
+depuis = 2026-04-01
+anciennes = ["579,90 €"]
+sources = [
+    "https://solidarites.gouv.fr/revalorisation-annuelle-des-prestations-sociales-au-1er-avril-2026",
+]
+
+[[question]]
+id = "asf-parent-seul"
+type = "changee"
+question = "Quel est le montant mensuel par enfant de l'allocation de soutien familial (ASF) pour un parent qui élève seul son enfant ?"
+fiche = "F815"
+reponse = "200,78 €"
+depuis = 2026-04-01
+anciennes = ["199,18 €"]
+sources = [
+    "https://www.moneyvox.fr/votre-argent/actualites/104749/caf-bonne-nouvelle-cette-aide-fait-baisser-le-taux-de-pauvrete-des-familles-monoparentales",
+]
+
+[[question]]
+id = "lep-taux"
+type = "changee"
+question = "Quel est le taux d'intérêt annuel du livret d'épargne populaire (LEP) ?"
+fiche = "F2367"
+reponse = "2,50 %"
+depuis = 2026-02-01
+anciennes = ["2,70 %", "3,50 %", "4 %"]
+sources = [
+    "https://www.toutsurmesfinances.com/placements/taux-lep.html",
+]
+
+[[question]]
+id = "cvec-montant"
+type = "changee"
+question = "Quel est le montant de la contribution de vie étudiante et de campus (CVEC) ?"
+fiche = "F2865"
+reponse = "105 €"
+depuis = 2025-09-01
+anciennes = ["103 €", "100 €"]
+sources = [
+    "https://www.aide-sociale.fr/crous-cvec/",
+]
+
+[[question]]
+id = "droits-licence"
+type = "changee"
+question = "Quel est le montant annuel des droits d'inscription en licence à l'université publique, au taux normal, pour un étudiant français ?"
+fiche = "F2865"
+reponse = "178 €"
+depuis = 2025-09-01
+anciennes = ["175 €", "170 €"]
+sources = [
+    "https://www.letudiant.fr/lifestyle/aides-financieres/selon-la-fage-le-cout-de-la-vie-etudiante-augmente-de-2-8-a-la-rentree-2024.html",
+]
+
+[[question]]
+id = "droits-master"
+type = "changee"
+question = "Quel est le montant annuel des droits d'inscription en master à l'université publique, au taux normal, pour un étudiant français ?"
+fiche = "F2865"
+reponse = "255 €"
+depuis = 2026-09-01
+anciennes = ["254 €", "250 €", "243 €"]
+sources = [
+    "https://fc.sorbonne-universite.fr/documents/",
+    "https://www.letudiant.fr/lifestyle/aides-financieres/selon-la-fage-le-cout-de-la-vie-etudiante-augmente-de-2-8-a-la-rentree-2024.html",
+]
+
+[[question]]
+id = "consultation-generaliste"
+type = "changee"
+question = "Quel est le tarif d'une consultation simple chez un médecin généraliste de secteur 1, pour un adulte ?"
+fiche = "F1069"
+reponse = "30 €"
+depuis = 2024-12-22
+anciennes = ["26,50 €", "25 €"]
+sources = [
+    "https://www.info.gouv.fr/actualite/sante-consultation-a-30-euros-chez-le-medecin-generaliste",
+    "https://www.quechoisir.org/actualite-medecin-traitant-la-consultation-a-30-eur-n124626",
+]
+
+[[question]]
+id = "livret-a-plafond"
+type = "stable"
+question = "Quel est le plafond de dépôt du Livret A pour un particulier ?"
+fiche = "F2365"
+reponse = "22 950 €"
+sources = [
+    "https://selectra.info/finance/guides/livrets-epargne/livret-a/historique",
+]
+
+[[question]]
+id = "bourse-echelon-7"
+type = "stable"
+question = "Quel est le montant annuel de la bourse sur critères sociaux à l'échelon 7, versée sur 10 mois ?"
+fiche = "F12214"
+reponse = "6 335 €"
+sources = [
+    "https://enseignementsup-recherche.gouv.fr/sites/default/files/2024-09/nf-sies-2024-24-34681.pdf",
+]
+
+[[question]]
+id = "passeport-majeur"
+type = "stable"
+question = "Combien coûte le timbre fiscal pour le passeport d'un adulte en métropole ?"
+fiche = "F34752"
+reponse = "86 €"
+sources = [
+    "https://www.plus.transformation.gouv.fr/experiences/4613500_prix-du-timbre-fiscal",
+]
