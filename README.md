@@ -28,4 +28,5 @@ d'une version à l'autre.
 [Fiches pratiques Particuliers](https://www.data.gouv.fr/datasets/fiches-pratiques-et-ressources-de-service-public-gouv-fr-particuliers),
 Service-Public.gouv.fr / DILA, Licence Ouverte 2.0.
 Le lien, le nom et la date du fichier utilisé sont dans `data/manifest.json`.
+(les réponses sont celles en vigueur au 29 décembre 2026)
 
