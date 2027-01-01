@@ -181,3 +181,249 @@ reponse = "86 €"
 sources = [
     "https://www.plus.transformation.gouv.fr/experiences/4613500_prix-du-timbre-fiscal",
 ]
+
+[[question]]
+id = "smic-mensuel-brut"
+type = "changee"
+question = "Quel est le montant du Smic mensuel brut pour 35 heures par semaine, hors Mayotte ?"
+fiche = "F2300"
+reponse = "1 897,35 €"
+depuis = 2026-12-01
+anciennes = ["1 867,02 €", "1 823,03 €"]
+sources = [
+    "https://selectra.info/finance/actualites/marche/smic-1er-decembre-1502-euros-prime-activite",
+    "https://www.info.gouv.fr/actualite/le-smic-revalorise-au-1er-janvier-2026",
+]
+
+[[question]]
+id = "franchise-medicament"
+type = "changee"
+question = "Quel est le montant de la franchise médicale par boîte de médicament ?"
+fiche = "F165"
+reponse = "1 €"
+depuis = 2024-03-31
+anciennes = ["0,50 €"]
+sources = [
+    "https://www.vidal.fr/actualites/30739-franchise-medicale-a-1-euro-sur-les-medicaments-entree-en-vigueur-le-31-mars-2024.html",
+]
+
+[[question]]
+id = "participation-forfaitaire"
+type = "changee"
+question = "Quel est le montant de la participation forfaitaire pour une consultation chez un médecin ?"
+fiche = "F165"
+reponse = "2 €"
+depuis = 2024-05-15
+anciennes = ["1 €"]
+sources = [
+    "https://informations.handicap.fr/d-consultation-deux-euros-medecin-participation-36625.php",
+]
+
+[[question]]
+id = "franchises-plafond-annuel"
+type = "changee"
+question = "Quel est le plafond annuel des franchises médicales par personne (médicaments, actes paramédicaux et transports) ?"
+fiche = "F165"
+reponse = "70 €"
+depuis = 2026-10-01
+anciennes = ["50 €"]
+sources = [
+    "https://www.legisocial.fr/actualites-sociales/8139-franchises-medicales-participations-forfaitaires-plafonds-passent-70.html",
+]
+
+[[question]]
+id = "forfait-hospitalier"
+type = "changee"
+question = "Quel est le montant du forfait hospitalier par jour à l'hôpital ou en clinique, hors psychiatrie ?"
+fiche = "F200"
+reponse = "23 €"
+depuis = 2026-03-01
+anciennes = ["20 €"]
+sources = [
+    "https://www.service-public.gouv.fr/particuliers/actualites/A18830",
+]
+
+[[question]]
+id = "consultation-enfant"
+type = "changee"
+question = "Quel est le tarif d'une consultation chez un généraliste de secteur 1 pour un enfant de moins de 6 ans ?"
+fiche = "F10874"
+reponse = "35 €"
+depuis = 2024-12-22
+anciennes = ["31,50 €"]
+sources = [
+    "https://www.service-public.gouv.fr/particuliers/actualites/A17435",
+]
+
+[[question]]
+id = "retraite-ne-en-1964"
+type = "changee"
+question = "À partir de quel âge un salarié né en 1964 peut-il partir en retraite, hors départ anticipé ?"
+fiche = "F14043"
+reponse = "62 ans et 9 mois"
+depuis = 2026-09-01
+anciennes = ["63 ans", "62 ans"]
+sources = [
+    "https://cms.law/fr/fra/a-la-une/plfss-pour-2026-une-lettre-rectificative-pour-suspendre-la-reforme-des-retraites",
+    "https://www.moneyvox.fr/retraite/actualites/106716/suspension-de-la-reforme-des-retraites-quest-ce-que-ca-change-pour-votre-age-de-depart",
+]
+
+[[question]]
+id = "retraite-ne-en-1968"
+type = "changee"
+question = "À partir de quel âge un salarié né en 1968 peut-il partir en retraite, hors départ anticipé ?"
+fiche = "F14043"
+reponse = "63 ans et 9 mois"
+depuis = 2026-09-01
+anciennes = ["64 ans", "62 ans"]
+sources = [
+    "https://www.cnbf.fr/wp-content/uploads/2026/01/IT-CNBF-Janvier-2026-Retraites-Reforme-de-la-reforme.pdf",
+    "https://www.moneyvox.fr/retraite/actualites/106716/suspension-de-la-reforme-des-retraites-quest-ce-que-ca-change-pour-votre-age-de-depart",
+]
+
+[[question]]
+id = "naturalisation-timbre"
+type = "changee"
+question = "Quel est le montant du timbre fiscal pour une demande de naturalisation par décret, hors Guyane ?"
+fiche = "F2213"
+reponse = "255 €"
+depuis = 2026-05-01
+anciennes = ["55 €"]
+sources = [
+    "https://www.service-public.gouv.fr/particuliers/actualites/A18881",
+]
+
+[[question]]
+id = "pass-culture-17-ans"
+type = "changee"
+question = "Quel montant reçoit-on sur le pass Culture à 17 ans ?"
+fiche = "F34959"
+reponse = "50 €"
+depuis = 2025-03-01
+anciennes = ["30 €"]
+sources = [
+    "https://www.letudiant.fr/college/le-pass-culture-reduit-de-moitie-pour-les-18-ans-et-supprime-pour-les-moins-de-17-ans-des-samedi-1e-mars.html",
+]
+
+[[question]]
+id = "pass-culture-18-ans"
+type = "changee"
+question = "Quel montant de base reçoit-on sur le pass Culture à 18 ans, sans le bonus ?"
+fiche = "F34959"
+reponse = "150 €"
+depuis = 2025-03-01
+anciennes = ["300 €"]
+sources = [
+    "https://www.letudiant.fr/college/le-pass-culture-reduit-de-moitie-pour-les-18-ans-et-supprime-pour-les-moins-de-17-ans-des-samedi-1e-mars.html",
+]
+
+[[question]]
+id = "stage-gratification"
+type = "changee"
+question = "Quel est le montant horaire minimum de la gratification d'un stagiaire étudiant en entreprise ?"
+fiche = "F32131"
+reponse = "4,50 €"
+depuis = 2026-01-01
+anciennes = ["4,35 €"]
+sources = [
+    "https://www.letudiant.fr/jobsstages/la-remuneration-des-stagiaires-augmente-en-2026-voici-combien-vous-toucherez.html",
+]
+
+[[question]]
+id = "permis-b-age"
+type = "changee"
+question = "À partir de quel âge peut-on obtenir le permis B ?"
+fiche = "F2828"
+reponse = "17 ans"
+depuis = 2024-01-01
+anciennes = ["18 ans"]
+sources = [
+    "https://www.info.gouv.fr/index.php/actualite/le-permis-de-conduire-possible-a-partir-de-17-ans",
+]
+
+[[question]]
+id = "bourse-echelon-0-bis"
+type = "stable"
+question = "Quel est le montant annuel de la bourse sur critères sociaux à l'échelon 0 bis, versée sur 10 mois ?"
+fiche = "F12214"
+reponse = "1 454 €"
+sources = [
+    "https://enseignementsup-recherche.gouv.fr/sites/default/files/2024-09/nf-sies-2024-24-34681.pdf",
+]
+
+[[question]]
+id = "preavis-logement-vide"
+type = "stable"
+question = "Quel est le préavis d'un locataire qui quitte un logement vide hors zone tendue, sans motif particulier ?"
+fiche = "F1168"
+reponse = "3 mois"
+
+[[question]]
+id = "preavis-logement-meuble"
+type = "stable"
+question = "Quel est le préavis d'un locataire qui quitte un logement meublé ?"
+fiche = "F1168"
+reponse = "1 mois"
+
+[[question]]
+id = "depot-garantie-vide"
+type = "stable"
+question = "Quel est le dépôt de garantie maximum pour un logement vide, loyer payé chaque mois ?"
+fiche = "F31269"
+reponse = "1 mois de loyer"
+
+[[question]]
+id = "depot-garantie-meuble"
+type = "stable"
+question = "Quel est le dépôt de garantie maximum pour un logement meublé, loyer payé chaque mois ?"
+fiche = "F31269"
+reponse = "2 mois de loyer"
+
+[[question]]
+id = "depot-garantie-retour"
+type = "stable"
+question = "En combien de temps maximum le dépôt de garantie doit-il être rendu si l'état des lieux de sortie est conforme ?"
+fiche = "F31269"
+reponse = "1 mois"
+
+[[question]]
+id = "conges-payes-mois"
+type = "stable"
+question = "Combien de jours ouvrables de congés payés un salarié du privé acquiert-il par mois de travail ?"
+fiche = "F2258"
+reponse = "2,5 jours ouvrables"
+
+[[question]]
+id = "conges-payes-an"
+type = "stable"
+question = "Combien de jours ouvrables de congés payés un salarié du privé acquiert-il pour une année complète de travail ?"
+fiche = "F2258"
+reponse = "30 jours ouvrables"
+
+[[question]]
+id = "duree-legale-travail"
+type = "stable"
+question = "Quelle est la durée légale du travail par semaine pour un salarié du privé à temps complet ?"
+fiche = "F2391"
+reponse = "35 heures"
+
+[[question]]
+id = "heures-sup-25"
+type = "stable"
+question = "Sans accord collectif, de combien sont majorées les 8 premières heures supplémentaires de la semaine ?"
+fiche = "F2391"
+reponse = "25 %"
+
+[[question]]
+id = "heures-sup-50"
+type = "stable"
+question = "Sans accord collectif, de combien sont majorées les heures supplémentaires à partir de la 44e heure de la semaine ?"
+fiche = "F2391"
+reponse = "50 %"
+
+[[question]]
+id = "heures-sup-contingent"
+type = "stable"
+question = "Sans accord collectif, quel est le contingent annuel d'heures supplémentaires par salarié ?"
+fiche = "F2391"
+reponse = "220 heures"
