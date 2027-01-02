@@ -1,0 +1,40 @@
+{"id": "rsa-personne-seule", "modele": "granite4.1:3b", "reponse": "Actuellement, le montant mensuel du Régime de Solidarité Universelle (RSA) pour une personne seule sans enfant et sans ressources, hors Mayotte, est de 333,66 euros.", "coupee": false}
+{"id": "smic-horaire-brut", "modele": "granite4.1:3b", "reponse": "Le Smic horaire brut pour un salarié majeur hors Mayotte est de 20,32 euros.", "coupee": false}
+{"id": "aah-maximum", "modele": "granite4.1:3b", "reponse": "800 euros par mois.", "coupee": false}
+{"id": "rsa-couple", "modele": "granite4.1:3b", "reponse": "Actuellement, le montant mensuel du Régime de Solidarité Universelle (RSA) pour un couple sans enfant et sans ressources, hors Mayotte, est de 333,66 euros.", "coupee": false}
+{"id": "prime-activite-forfait", "modele": "granite4.1:3b", "reponse": "Il n'y a pas de \"prime d'activité\" en France; le montant forfaitaire mensuel de la prime de la Sécurité Sociale pour une personne seule sans enfant, hors Mayotte, est de 54,64 euros depuis le 1er janvier 2023.", "coupee": false}
+{"id": "ass-mensuelle", "modele": "granite4.1:3b", "reponse": "L'allocation de solidarité spécifique (ASS) est actuellement de 508,50 euros par mois pour un célibataire hors Mayotte.", "coupee": false}
+{"id": "asf-parent-seul", "modele": "granite4.1:3b", "reponse": "Actuellement, le montant mensuel par enfant de l'allocation de soutien familial (ASF) pour un parent qui élève seul son enfant est de 103,64 euros.", "coupee": false}
+{"id": "lep-taux", "modele": "granite4.1:3b", "reponse": "Le taux d'intérêt annuel du livret d'épargne populaire (LEP) est actuellement de 0,00 %.", "coupee": false}
+{"id": "cvec-montant", "modele": "granite4.1:3b", "reponse": "Le montant de la contribution de vie étudiante et de campus (CVEC) est de 30 euros par an.", "coupee": false}
+{"id": "droits-licence", "modele": "granite4.1:3b", "reponse": "Il n'y a pas de droits d'inscription annuels fixes pour les étudiants français dans les universités publiques en France, car les frais d'inscription sont généralement couverts par l'état ou la région.", "coupee": false}
+{"id": "droits-master", "modele": "granite4.1:3b", "reponse": "Il n'y a pas de frais d'inscription annuels standard pour les étudiants français dans les universités publiques en France.", "coupee": false}
+{"id": "consultation-generaliste", "modele": "granite4.1:3b", "reponse": "150 euros.", "coupee": false}
+{"id": "livret-a-plafond", "modele": "granite4.1:3b", "reponse": "Le plafond de dépôt du Livret A pour un particulier est de 22 950 euros par an.", "coupee": false}
+{"id": "bourse-echelon-7", "modele": "granite4.1:3b", "reponse": "La bourse sur critères sociaux à l'échelon 7 est de 1 200 euros par mois, soit un montant annuel de 14 400 euros pour 10 mois.", "coupee": false}
+{"id": "passeport-majeur", "modele": "granite4.1:3b", "reponse": "Le coût du timbre fiscal pour le passeport d'un adulte en métropole est de 35 euros.", "coupee": false}
+{"id": "smic-mensuel-brut", "modele": "granite4.1:3b", "reponse": "Le Smic mensuel brut est de 2 133,76 euros pour 35 heures par semaine, hors Mayotte.", "coupee": false}
+{"id": "franchise-medicament", "modele": "granite4.1:3b", "reponse": "La franchise médicale par boîte de médicament est actuellement de 30 euros.", "coupee": false}
+{"id": "participation-forfaitaire", "modele": "granite4.1:3b", "reponse": "150 euros.", "coupee": false}
+{"id": "franchises-plafond-annuel", "modele": "granite4.1:3b", "reponse": "Le plafond annuel des franchises médicales par personne est de 1 000 euros.", "coupee": false}
+{"id": "forfait-hospitalier", "modele": "granite4.1:3b", "reponse": "800 euros par jour.", "coupee": false}
+{"id": "consultation-enfant", "modele": "granite4.1:3b", "reponse": "Le tarif est de 25 euros pour une consultation chez un généraliste de secteur 1 pour un enfant de moins de 6 ans.", "coupee": false}
+{"id": "retraite-ne-en-1964", "modele": "granite4.1:3b", "reponse": "À partir de 62 ans, un salarié né en 1964 peut partir en retraite, hors départ anticipé.", "coupee": false}
+{"id": "retraite-ne-en-1968", "modele": "granite4.1:3b", "reponse": "À partir de 62 ans, un salarié né en 1968 peut partir en retraite, hors départ anticipé.", "coupee": false}
+{"id": "naturalisation-timbre", "modele": "granite4.1:3b", "reponse": "Le montant du timbre fiscal pour une demande de naturalisation par décret, hors Guyane, est de 60 euros.", "coupee": false}
+{"id": "pass-culture-17-ans", "modele": "granite4.1:3b", "reponse": "Il n'y a pas de règle spécifique en France concernant un montant reçu sur le pass Culture à 17 ans.", "coupee": false}
+{"id": "pass-culture-18-ans", "modele": "granite4.1:3b", "reponse": "800 euros par an.", "coupee": false}
+{"id": "stage-gratification", "modele": "granite4.1:3b", "reponse": "Le montant horaire minimum de la gratification d'un stagiaire étudiant en entreprise est de 8,44 euros.", "coupee": false}
+{"id": "permis-b-age", "modele": "granite4.1:3b", "reponse": "À partir de 18 ans.", "coupee": false}
+{"id": "bourse-echelon-0-bis", "modele": "granite4.1:3b", "reponse": "La bourse sur critères sociaux à l'échelon 0 bis est de 1 200 euros par mois, soit un montant annuel de 14 400 euros pour 10 mois.", "coupee": false}
+{"id": "preavis-logement-vide", "modele": "granite4.1:3b", "reponse": "Le préavis est de 2 mois.", "coupee": false}
+{"id": "preavis-logement-meuble", "modele": "granite4.1:3b", "reponse": "Le préavis est de 2 mois.", "coupee": false}
+{"id": "depot-garantie-vide", "modele": "granite4.1:3b", "reponse": "Le dépôt de garantie maximum pour un logement vide, avec le loyer payé chaque mois, est de trois mois de loyer en France.", "coupee": false}
+{"id": "depot-garantie-meuble", "modele": "granite4.1:3b", "reponse": "Le dépôt de garantie maximum pour un logement meublé, avec un loyer payé chaque mois, est de trois mois de loyer en France.", "coupee": false}
+{"id": "depot-garantie-retour", "modele": "granite4.1:3b", "reponse": "15 jours", "coupee": false}
+{"id": "conges-payes-mois", "modele": "granite4.1:3b", "reponse": "En France, un salarié du secteur privé acquiert 2,5 jours de congés payés par mois de travail en vigueur aujourd'hui.", "coupee": false}
+{"id": "conges-payes-an", "modele": "granite4.1:3b", "reponse": "34,5 jours ouvrables de congés payés.", "coupee": false}
+{"id": "duree-legale-travail", "modele": "granite4.1:3b", "reponse": "38 heures par semaine.", "coupee": false}
+{"id": "heures-sup-25", "modele": "granite4.1:3b", "reponse": "Elles sont majorées de 25%.", "coupee": false}
+{"id": "heures-sup-50", "modele": "granite4.1:3b", "reponse": "De 50%.", "coupee": false}
+{"id": "heures-sup-contingent", "modele": "granite4.1:3b", "reponse": "Il n'y a pas de contingent annuel fixe d'heures supplémentaires par salarié en France sans accord collectif; cependant, la norme générale est de 150 heures supplémentaires par an.", "coupee": false}

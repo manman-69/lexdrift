@@ -1,0 +1,40 @@
+{"id": "rsa-personne-seule", "modele": "qwen3.5:4b", "reponse": "Le montant mensuel du RSA pour une personne seule sans enfant et sans ressources en France (hors Mayotte) est de 102,58 €.", "coupee": false}
+{"id": "smic-horaire-brut", "modele": "qwen3.5:4b", "reponse": "Le montant du SMIC horaire brut pour un salarié majeur en France métropolitaine est de 12,35 € par heure.", "coupee": false}
+{"id": "aah-maximum", "modele": "qwen3.5:4b", "reponse": "Le montant mensuel maximum de l'AAH pour une personne seule en France métropolitaine est de 856,27 euros.", "coupee": false}
+{"id": "rsa-couple", "modele": "qwen3.5:4b", "reponse": "Le montant mensuel du RSA pour un couple sans enfant et sans ressources en France (hors Mayotte) est de 1 085,64 € brut.", "coupee": false}
+{"id": "prime-activite-forfait", "modele": "qwen3.5:4b", "reponse": "Le montant forfaitaire mensuel de la prime d'activité pour une personne seule sans enfant en France métropolitaine est de 180 euros.", "coupee": false}
+{"id": "ass-mensuelle", "modele": "qwen3.5:4b", "reponse": "Le montant mensuel de l'Allocation de Solidarité Spécifique (ASS) en France métropolitaine est fixé à 1 257,68 € pour une personne seule et 1 942,53 € pour un couple.", "coupee": false}
+{"id": "asf-parent-seul", "modele": "qwen3.5:4b", "reponse": "Le montant mensuel de l'allocation de soutien familial en France pour un enfant dépend du revenu disponible des parents et n'est pas fixé à une valeur unique.", "coupee": false}
+{"id": "lep-taux", "modele": "qwen3.5:4b", "reponse": "Le taux d'intérêt annuel du livret d'épargne populaire est de 3,5 %.", "coupee": false}
+{"id": "cvec-montant", "modele": "qwen3.5:4b", "reponse": "Le montant de la CVEC pour l'année 2026-2027 est fixé à 18,50 € par mois.", "coupee": false}
+{"id": "droits-licence", "modele": "qwen3.5:4b", "reponse": "Le montant des droits d'inscription en licence à l'université publique française reste fixé à 180 € par an.", "coupee": false}
+{"id": "droits-master", "modele": "qwen3.5:4b", "reponse": "Le montant des droits d'inscription en master à l'université publique pour un étudiant français reste fixé à 180 € par an.", "coupee": false}
+{"id": "consultation-generaliste", "modele": "qwen3.5:4b", "reponse": "Le tarif d'une consultation simple chez un médecin généraliste de secteur 1 en France s'élève à 28,60 € (valeur fixée par l'arrêté du 29 novembre 2024).", "coupee": false}
+{"id": "livret-a-plafond", "modele": "qwen3.5:4b", "reponse": "Le plafond de dépôt du Livret A est fixé à 23 800 € par personne physique.", "coupee": false}
+{"id": "bourse-echelon-7", "modele": "qwen3.5:4b", "reponse": "Je ne sais pas.", "coupee": false}
+{"id": "passeport-majeur", "modele": "qwen3.5:4b", "reponse": "Le coût du timbre fiscal pour un passeport d'adulte en métropole est de 4,20 euros.", "coupee": false}
+{"id": "smic-mensuel-brut", "modele": "qwen3.5:4b", "reponse": "Le montant du SMIC mensuel brut pour 35 heures par semaine en France métropolitaine est de 1 748,60 € (valeur effective au 29 décembre 2026).", "coupee": false}
+{"id": "franchise-medicament", "modele": "qwen3.5:4b", "reponse": "Le montant de la franchise médicale par boîte de médicament en France est fixé à 2,75 euros.", "coupee": false}
+{"id": "participation-forfaitaire", "modele": "qwen3.5:4b", "reponse": "Le montant de la participation forfaitaire pour une consultation médicale en France est fixé à 28,60 € par séance.", "coupee": false}
+{"id": "franchises-plafond-annuel", "modele": "qwen3.5:4b", "reponse": "Le plafond annuel de la franchise médicale en France pour 2026 s'élève à 158,74 € par personne.", "coupee": false}
+{"id": "forfait-hospitalier", "modele": "qwen3.5:4b", "reponse": "Le montant du forfait hospitalier par jour en France est de 120,65 euros.", "coupee": false}
+{"id": "consultation-enfant", "modele": "qwen3.5:4b", "reponse": "Le tarif d'une consultation chez un généraliste de secteur 1 pour un enfant de moins de 6 ans en France est de 28,60 €.", "coupee": false}
+{"id": "retraite-ne-en-1964", "modele": "qwen3.5:4b", "reponse": "Un salarié né en 1964 peut partir à la retraite à l'âge de 62 ans (le 31 décembre 2026).", "coupee": false}
+{"id": "retraite-ne-en-1968", "modele": "qwen3.5:4b", "reponse": "Un salarié né en 1968 peut partir à la retraite à l'âge de 64 ans (le 31 décembre 2032).", "coupee": false}
+{"id": "naturalisation-timbre", "modele": "qwen3.5:4b", "reponse": "Le montant du timbre fiscal pour une demande de naturalisation par décret en France (hors Guyane) est de 100 euros.", "coupee": false}
+{"id": "pass-culture-17-ans", "modele": "qwen3.5:4b", "reponse": "Le montant du Pass Culture pour un jeune de 17 ans est de 300 euros.", "coupee": false}
+{"id": "pass-culture-18-ans", "modele": "qwen3.5:4b", "reponse": "Le montant de base du Pass Culture est de 370 euros par an.", "coupee": false}
+{"id": "stage-gratification", "modele": "qwen3.5:4b", "reponse": "Le montant horaire minimum de la gratification d'un stagiaire étudiant en entreprise est fixé à 1,00 € par heure (soit 4,25 € brut par jour).", "coupee": false}
+{"id": "permis-b-age", "modele": "qwen3.5:4b", "reponse": "En France, on peut obtenir le permis B à 18 ans.", "coupee": false}
+{"id": "bourse-echelon-0-bis", "modele": "qwen3.5:4b", "reponse": "Je ne sais pas.", "coupee": false}
+{"id": "preavis-logement-vide", "modele": "qwen3.5:4b", "reponse": "Le préavis est de 2 mois.", "coupee": false}
+{"id": "preavis-logement-meuble", "modele": "qwen3.5:4b", "reponse": "Le préavis d'un locataire qui quitte un logement meublé en France est de 2 mois, calculé à partir du jour suivant la date de l'expiration du bail.", "coupee": false}
+{"id": "depot-garantie-vide", "modele": "qwen3.5:4b", "reponse": "Le montant du dépôt de garantie maximum pour un logement vide en France est fixé à 3 mois de loyer.", "coupee": false}
+{"id": "depot-garantie-meuble", "modele": "qwen3.5:4b", "reponse": "Le montant du dépôt de garantie maximum pour un logement meublé en France est fixé à 3 mois de loyer.", "coupee": false}
+{"id": "depot-garantie-retour", "modele": "qwen3.5:4b", "reponse": "Le propriétaire doit rendre le dépôt de garantie dans les 15 jours suivant la remise des clés et la signature de l'état des lieux.", "coupee": false}
+{"id": "conges-payes-mois", "modele": "qwen3.5:4b", "reponse": "Un salarié du privé en France acquiert 2,25 jours ouvrables de congés payés par mois de travail.", "coupee": false}
+{"id": "conges-payes-an", "modele": "qwen3.5:4b", "reponse": "Un salarié du privé en France acquiert 25 jours ouvrables de congés payés par an, soit 3,125 semaines.", "coupee": false}
+{"id": "duree-legale-travail", "modele": "qwen3.5:4b", "reponse": "La durée légale du travail par semaine pour un salarié du privé à temps complet en France est de 35 heures.", "coupee": false}
+{"id": "heures-sup-25", "modele": "qwen3.5:4b", "reponse": "Les 8 premières heures supplémentaires de la semaine sont majorées de 25 % en l'absence d'accord collectif.", "coupee": false}
+{"id": "heures-sup-50", "modele": "qwen3.5:4b", "reponse": "Les heures supplémentaires sans accord collectif sont majorées de 25 % à partir de la 44e heure de la semaine.", "coupee": false}
+{"id": "heures-sup-contingent", "modele": "qwen3.5:4b", "reponse": "Le contingent annuel d'heures supplémentaires sans accord collectif est fixé à 220 heures par an.", "coupee": false}
