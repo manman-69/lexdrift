@@ -7,5 +7,14 @@
     "date_fichier": "Mon, 28 Dec 2026 12:00:10 GMT",
     "sha256": "c8cef63b50f9b1ed052cfd10b53d4d1507e5291ad9a2c0c00ed43d442508c463",
     "nombre_fiches": 2996
+  },
+  {
+    "extraction": "2027-01-02",
+    "producteur": "Service-Public.gouv.fr / DILA",
+    "url": "https://lecomarquage.service-public.gouv.fr/vdd/3.5/part/zip/vosdroits-latest.zip",
+    "nom_fichier": "vosdroits-latest.zip",
+    "date_fichier": "Sat, 02 Jan 2027 02:00:09 GMT",
+    "sha256": "07d61f34691fcb0cd0637ad4ad834e2433408095aca7e10f64ccde1b0780acb7",
+    "nombre_fiches": 2986
   }
 ]

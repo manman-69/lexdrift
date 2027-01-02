@@ -87,7 +87,7 @@ def make_snapshot(
         fiches = count_fiches(folder / "xml")
         if fiches == 0:
             raise ValueError("Aucune fiche F*.xml trouvée dans l'archive.")
-    except Exception:
+    except BaseException:
         shutil.rmtree(folder)  # sinon il reste un dossier à moitié rempli
         raise
 
